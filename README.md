@@ -2,6 +2,15 @@
 <h3 align="center">Computer Science Student • Frontend Enthusiast • Problem Solver</h3>
 
 <p align="center">
+	<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=2800&pause=900&color=F75C7E&center=true&vCenter=true&width=900&lines=Building+clean+and+creative+frontend+experiences;Passionate+about+DSA+%2B+Problem+Solving;Always+learning%2C+always+building" alt="Typing Animation" />
+</p>
+
+<p align="center">
+	<img src="https://komarev.com/ghpvc/?username=Srilathasamantapudi&label=Profile+Views&color=0e75b6&style=flat" alt="profile views" />
+	<img src="https://img.shields.io/github/followers/Srilathasamantapudi?label=Followers&style=flat&color=blue" alt="followers" />
+</p>
+
+<p align="center">
 	<a href="mailto:srilathasamanthapudi225@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" /></a>
 	<a href="https://www.linkedin.com/in/srilatha-samantapudi/"><img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin" /></a>
 	<a href="https://github.com/Srilathasamantapudi"><img src="https://img.shields.io/badge/GitHub-Portfolio-black?style=for-the-badge&logo=github" /></a>
@@ -93,6 +102,18 @@ Dedicated and enthusiastic Computer Science student with a strong foundation in 
 - Phone: +91 9666816849
 - LinkedIn: https://www.linkedin.com/in/srilatha-samantapudi/
 - GitHub: https://github.com/Srilathasamantapudi
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+	<img height="165" src="https://streak-stats.demolab.com?user=Srilathasamantapudi&theme=radical&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+	<img src="https://github-readme-activity-graph.vercel.app/graph?username=Srilathasamantapudi&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph" />
+</p>
 
 ---
 
